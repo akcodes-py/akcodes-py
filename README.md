@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3776AB,100:FFD343&height=200&section=header&text=Atul%20Kumar&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=AI%20Security%20%7C%20Python%20Backend%20%7C%20Agentic%20AI&descAlignY=60&animation=fadeIn" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3776AB,100:FFD343&height=200&section=header&text=Atul%20Kumar&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=AI/ML%20%7C%20Full%20Stack%20Dev%20%7C%20Open%20Source&descAlignY=60&animation=fadeIn" alt="header" />
 </div>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1200&color=FFD343&center=true&vCenter=true&width=680&lines=Hi%2C+I%27m+Atul+Kumar;AI+Security+%26+Python+Backend+Engineer;Deterministic+LLM+%26+Agentic+Guardrails;OWASP+LLM+Top+10+%7C+AppSec+%7C+FastAPI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1200&color=FFD343&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Atul+Kumar;AI%2FML+%26+Full+Stack+Developer;FinTech+%26+Agentic+AI+Explorer;Turning+Coffee+into+Code" alt="Typing SVG" />
 </h1>
 
 <div align="center">
@@ -21,31 +21,7 @@
 
 ---
 
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/atul-kumar-07x/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge)](https://github.com/akcodes-py)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:atulkumarm.512@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white&style=for-the-badge)](https://atulx-kumar.vercel.app)
-
-</div>
-
----
-
-## 🛡️ Featured AI Security & Systems Projects
-
-| Project | Focus | Key Engineering & Security Highlights |
-| :--- | :--- | :--- |
-| [**VigilMesh**](https://github.com/akcodes-py/VigilMesh) | Agentic AI Runtime Security | Zero-trust gateway for multi-agent systems with Ed25519/JCS signed manifests, Redis taint propagation, AES-256-GCM vaulting, and SHA-256 audit chains. **100% (20/20) OWASP Agentic Top 10 containment** at **1.68 ms p95** latency. |
-| [**SentinelOps**](https://github.com/akcodes-py/SentinelOps) | LLM Security Gateway | 5-checkpoint policy-as-code LLM gateway featuring Microsoft Presidio PII redaction, single-`SELECT` SQL sandboxing, HITL approval queues, and OWASP ZAP DAST verification. Reduced red-team ASR from **68.0% → 6.0%**. |
-| [**Instant Mechanic**](https://github.com/akcodes-py/Instant-Mechanic-AI-Diagnostic-Bot) | Hardened Multimodal AI | Dockerized FastAPI vehicle diagnostics assistant (YOLO11n `0.979 mAP50`, DeBERTa-v3 + MAPIE conformal calibration) with 2-layer prompt-injection defense (**95% blocked**) and Burp Suite Repeater VAPT evidence. |
-| [**OmniGuard AML**](https://github.com/akcodes-py/omniguard-aml) | FinTech & Compliance AI | Multi-agent AML investigation platform (LightGBM + SHAP, NetworkX, LangGraph) backed by a deterministic Python citation verifier across PaySim & IBM HI-Small datasets. |
-
----
-
-## 🐍 Profile
+## 🐍 Python — My Primary Language
 
 ```python
 # akcodes-py/profile.py
@@ -63,3 +39,89 @@ class AtulKumar:
         return "🔎 Threat Model  →  🛡️ Policy Gate  →  🧪 Red-Team  →  🚀 Ship"
 
 print(AtulKumar().workflow())
+```
+
+---
+
+## 🎯 What Drives Me
+
+<div align="center">
+
+✨ **Building Intelligent Systems** | 🐍 **Python-First Engineering** | 🏗️ **Scaling from MVP to Production**
+
+⚡ **Agentic AI & RAG** | 🌐 **Open Source Collaboration** | 🧩 **Solving Real-World Problems**
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/atul-kumar-07x/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge)](https://github.com/akcodes-py)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:atulkumarm.512@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white&style=for-the-badge)](https://atulx-kumar.vercel.app)
+
+</div>
+
+---
+
+## 💻 Tech Stack
+
+<div align="center">
+
+<table width="100%" cellspacing="1" cellpadding="12" bgcolor="#0D1117">
+  <tr>
+    <td colspan="3" bgcolor="#111827">
+      <strong>Languages</strong> &nbsp;
+      <img src="https://img.shields.io/badge/Python-%E2%98%85%E2%98%85%E2%98%85%E2%98%85%E2%98%85-FFD343?style=flat&logo=python&logoColor=3776AB" alt="Python level" />
+      <br /><br />
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=py,c,js,ts,go,rust,bash,html,css&theme=dark&perline=9" alt="languages" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" bgcolor="#111827" valign="top">
+      <strong>Web Development</strong><br /><br />
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,tailwind,bootstrap&theme=dark&perline=4" alt="web development" />
+      </a>
+    </td>
+    <td width="33%" bgcolor="#111827" valign="top">
+      <strong>Backend & Runtime</strong><br /><br />
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,django,npm,pnpm&theme=dark&perline=4" alt="backend and runtime" />
+      </a>
+    </td>
+    <td width="33%" bgcolor="#111827" valign="top">
+      <strong>Databases</strong><br /><br />
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,postgres,redis&theme=dark&perline=5" alt="databases" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td bgcolor="#111827" valign="top">
+      <strong>Cloud & Hosting</strong><br /><br />
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=gcp,firebase,vercel,netlify,railway&theme=dark&perline=4" alt="cloud and hosting" />
+      </a>
+    </td>
+    <td bgcolor="#111827" valign="top">
+      <strong>🐍 ML & AI (Python)</strong><br /><br />
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark&perline=4" alt="ml and ai" />
+      </a>
+      <br />
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain" />
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=google&logoColor=white" alt="Gemini" />
+      <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="HuggingFace" />
+    </td>
+    <td bgcolor="#111827" valign="top">
+      <strong>Tools</strong><br /><br />
+      <a href="https://skillicons.dev">
+        <img src="
