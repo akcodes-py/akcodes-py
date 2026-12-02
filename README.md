@@ -124,4 +124,92 @@ print(AtulKumar().workflow())
     <td bgcolor="#111827" valign="top">
       <strong>Tools</strong><br /><br />
       <a href="https://skillicons.dev">
-        <img src="
+        <img src="https://skillicons.dev/icons?i=git,github,docker,figma&theme=dark&perline=4" alt="tools" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td bgcolor="#111827" valign="top">
+      <strong>GenAI & LLM</strong><br /><br />
+      <img src="https://skillicons.dev/icons?i=fastapi" height="40" alt="FastAPI" />
+      <img src="https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/langchain.png" alt="LangChain Logo" width="40" />
+      <img src="https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/langgraph.png" alt="LangGraph Logo" width="40" />
+    </td>
+    <td colspan="2" bgcolor="#111827" valign="top">
+      <strong>Other / Hardware</strong><br /><br />
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=threejs,raspberrypi,arduino&theme=dark&perline=3" alt="hardware and 3d" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<a href="https://github.com/akcodes-py">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=akcodes-py&show_icons=true&theme=aura_dark" alt="stats" />
+</a>
+<a href="https://github.com/akcodes-py">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akcodes-py&layout=compact&theme=aura_dark&langs_count=8&card_width=320&hide=jupyter%20notebook" alt="top languages" />
+</a>
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats-eight.vercel.app?user=akcodes-py&theme=aura_dark" alt="streak" />
+
+</div>
+
+---
+
+## 📈 Activity Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=akcodes-py&bg_color=0D1117&color=FFD343&line=3776AB&point=FFFFFF&area=true&hide_border=true" width="100%" alt="activity graph" />
+
+</div>
+
+---
+
+## 🐍 Python Snake Contributions
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akcodes-py/akcodes-py/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akcodes-py/akcodes-py/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/akcodes-py/akcodes-py/output/github-snake.svg" />
+</picture>
+
+</div>
+
+---
+
+## 🛡️ Featured AI Security & Systems Projects
+
+| Project | Focus | Key Engineering & Security Highlights |
+| :--- | :--- | :--- |
+| [**VigilMesh**](https://github.com/akcodes-py/VigilMesh) | Agentic AI Runtime Security | Zero-trust gateway for multi-agent systems with Ed25519/JCS signed manifests, Redis taint propagation, AES-256-GCM vaulting, and SHA-256 audit chains. **100% (20/20) OWASP Agentic Top 10 containment** at **1.68 ms p95** latency. |
+| [**SentinelOps**](https://github.com/akcodes-py/SentinelOps) | LLM Security Gateway | 5-checkpoint policy-as-code LLM gateway featuring Microsoft Presidio PII redaction, single-`SELECT` SQL sandboxing, HITL approval queues, and OWASP ZAP DAST verification. Reduced red-team ASR from **68.0% → 6.0%**. |
+| [**Instant Mechanic**](https://github.com/akcodes-py/Instant-Mechanic-AI-Diagnostic-Bot) | Hardened Multimodal AI | Dockerized FastAPI vehicle diagnostics assistant (YOLO11n `0.979 mAP50`, DeBERTa-v3 + MAPIE conformal calibration) with 2-layer prompt-injection defense (**95% blocked**) and Burp Suite Repeater VAPT evidence. |
+| [**OmniGuard AML**](https://github.com/akcodes-py/omniguard-aml) | FinTech & Compliance AI | Multi-agent AML investigation platform (LightGBM + SHAP, NetworkX, LangGraph) backed by a deterministic Python citation verifier across PaySim & IBM HI-Small datasets. |
+
+---
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Arise%2C+Awake%2C+and+Stop+not+till+the+goal+is+reached.&author=Swami+Vivekananda" alt="quote" />
+
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3776AB,100:FFD343&height=120&section=footer" alt="footer" />
+</div>
